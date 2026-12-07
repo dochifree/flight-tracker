@@ -7,7 +7,7 @@
   },
   "ICN-HKT": {
    "empty": 0,
-   "ok": 14305,
+   "ok": 14314,
    "skip_until": ""
   },
   "GMP-SHE": {
@@ -27,7 +27,7 @@
   },
   "ICN-TAG": {
    "empty": 0,
-   "ok": 14324,
+   "ok": 14331,
    "skip_until": ""
   },
   "GMP-CGK": {
@@ -82,7 +82,7 @@
   },
   "ICN-MYJ": {
    "empty": 0,
-   "ok": 13220,
+   "ok": 13230,
    "skip_until": ""
   },
   "GMP-CNX": {
@@ -187,7 +187,7 @@
   },
   "ICN-KOJ": {
    "empty": 0,
-   "ok": 13882,
+   "ok": 13885,
    "skip_until": ""
   },
   "ICN-HAK": {
@@ -197,7 +197,7 @@
   },
   "ICN-OKA": {
    "empty": 0,
-   "ok": 14093,
+   "ok": 14097,
    "skip_until": ""
   },
   "ICN-TFU": {
@@ -222,12 +222,12 @@
   },
   "ICN-HPH": {
    "empty": 0,
-   "ok": 13847,
+   "ok": 13854,
    "skip_until": ""
   },
   "GMP-KIX": {
    "empty": 0,
-   "ok": 14473,
+   "ok": 14480,
    "skip_until": ""
   },
   "GMP-NGS": {
@@ -287,7 +287,7 @@
   },
   "ICN-PQC": {
    "empty": 0,
-   "ok": 14353,
+   "ok": 14360,
    "skip_until": ""
   },
   "GMP-HAK": {
@@ -307,7 +307,7 @@
   },
   "ICN-KIX": {
    "empty": 0,
-   "ok": 14395,
+   "ok": 14396,
    "skip_until": ""
   },
   "ICN-SHE": {
@@ -372,7 +372,7 @@
   },
   "ICN-CNX": {
    "empty": 0,
-   "ok": 13647,
+   "ok": 13652,
    "skip_until": ""
   },
   "GMP-KMQ": {
@@ -467,7 +467,7 @@
   },
   "ICN-SDJ": {
    "empty": 0,
-   "ok": 12227,
+   "ok": 12232,
    "skip_until": ""
   },
   "ICN-BKI": {
@@ -497,7 +497,7 @@
   },
   "ICN-CTS": {
    "empty": 0,
-   "ok": 13033,
+   "ok": 13034,
    "skip_until": ""
   },
   "GMP-PEN": {
@@ -542,12 +542,12 @@
   },
   "ICN-HND": {
    "empty": 0,
-   "ok": 14431,
+   "ok": 14440,
    "skip_until": ""
   },
   "ICN-FUK": {
    "empty": 0,
-   "ok": 13847,
+   "ok": 13854,
    "skip_until": ""
   },
   "GMP-HRB": {
@@ -582,7 +582,7 @@
   },
   "ICN-KLO": {
    "empty": 0,
-   "ok": 12189,
+   "ok": 12195,
    "skip_until": ""
   },
   "ICN-OIT": {
@@ -597,7 +597,7 @@
   },
   "ICN-NGS": {
    "empty": 0,
-   "ok": 4799,
+   "ok": 4801,
    "skip_until": ""
   },
   "ICN-KMG": {
@@ -692,7 +692,7 @@
   },
   "ICN-KUL": {
    "empty": 0,
-   "ok": 14291,
+   "ok": 14295,
    "skip_until": ""
   },
   "ICN-AOJ": {
@@ -747,7 +747,7 @@
   },
   "GMP-TSA": {
    "empty": 0,
-   "ok": 13795,
+   "ok": 13803,
    "skip_until": ""
   },
   "ICN-TSA": {
@@ -771,7 +771,7 @@
    "skip_until": "2026-12-12"
   }
  },
- "updated_at": "2026-12-07 08:05",
+ "updated_at": "2026-12-07 22:01",
  "empty_seen": {
   "ICN|NGS|2027-01-29|3": "2026-11-23 00:40",
   "ICN|AOJ|2027-02-10|4": "2026-11-27 06:51",
