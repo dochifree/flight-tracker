@@ -57,12 +57,12 @@
   },
   "ICN-CGK": {
    "empty": 0,
-   "ok": 14911,
+   "ok": 14919,
    "skip_until": ""
   },
   "ICN-CXR": {
    "empty": 0,
-   "ok": 15056,
+   "ok": 15062,
    "skip_until": ""
   },
   "ICN-CSX": {
@@ -77,12 +77,12 @@
   },
   "ICN-HAN": {
    "empty": 0,
-   "ok": 14978,
+   "ok": 14986,
    "skip_until": ""
   },
   "ICN-MYJ": {
    "empty": 0,
-   "ok": 13743,
+   "ok": 13749,
    "skip_until": ""
   },
   "GMP-CNX": {
@@ -127,7 +127,7 @@
   },
   "ICN-KMQ": {
    "empty": 0,
-   "ok": 14647,
+   "ok": 14650,
    "skip_until": ""
   },
   "ICN-HGH": {
@@ -187,7 +187,7 @@
   },
   "ICN-KOJ": {
    "empty": 0,
-   "ok": 14497,
+   "ok": 14498,
    "skip_until": ""
   },
   "ICN-HAK": {
@@ -197,7 +197,7 @@
   },
   "ICN-OKA": {
    "empty": 0,
-   "ok": 14727,
+   "ok": 14729,
    "skip_until": ""
   },
   "ICN-TFU": {
@@ -227,7 +227,7 @@
   },
   "GMP-KIX": {
    "empty": 0,
-   "ok": 15147,
+   "ok": 15152,
    "skip_until": ""
   },
   "GMP-NGS": {
@@ -252,7 +252,7 @@
   },
   "ICN-VTE": {
    "empty": 0,
-   "ok": 14866,
+   "ok": 14867,
    "skip_until": ""
   },
   "GMP-SDJ": {
@@ -287,7 +287,7 @@
   },
   "ICN-PQC": {
    "empty": 0,
-   "ok": 15017,
+   "ok": 15020,
    "skip_until": ""
   },
   "GMP-HAK": {
@@ -327,7 +327,7 @@
   },
   "ICN-CEB": {
    "empty": 0,
-   "ok": 15121,
+   "ok": 15124,
    "skip_until": ""
   },
   "GMP-DAD": {
@@ -352,12 +352,12 @@
   },
   "ICN-BKK": {
    "empty": 0,
-   "ok": 15126,
+   "ok": 15127,
    "skip_until": ""
   },
   "ICN-NRT": {
    "empty": 0,
-   "ok": 14983,
+   "ok": 14989,
    "skip_until": ""
   },
   "GMP-TAG": {
@@ -467,12 +467,12 @@
   },
   "ICN-SDJ": {
    "empty": 0,
-   "ok": 12849,
+   "ok": 12856,
    "skip_until": ""
   },
   "ICN-BKI": {
    "empty": 0,
-   "ok": 14998,
+   "ok": 15001,
    "skip_until": ""
   },
   "ICN-SZX": {
@@ -517,7 +517,7 @@
   },
   "ICN-NGO": {
    "empty": 0,
-   "ok": 15014,
+   "ok": 15020,
    "skip_until": ""
   },
   "GMP-NRT": {
@@ -597,7 +597,7 @@
   },
   "ICN-NGS": {
    "empty": 0,
-   "ok": 4991,
+   "ok": 4995,
    "skip_until": ""
   },
   "ICN-KMG": {
@@ -637,7 +637,7 @@
   },
   "ICN-HIJ": {
    "empty": 0,
-   "ok": 14567,
+   "ok": 14569,
    "skip_until": ""
   },
   "ICN-NKG": {
@@ -697,7 +697,7 @@
   },
   "ICN-AOJ": {
    "empty": 0,
-   "ok": 7004,
+   "ok": 7009,
    "skip_until": ""
   },
   "ICN-DPS": {
@@ -737,7 +737,7 @@
   },
   "ICN-RMQ": {
    "empty": 0,
-   "ok": 14524,
+   "ok": 14532,
    "skip_until": ""
   },
   "ICN-TPE": {
@@ -747,7 +747,7 @@
   },
   "GMP-TSA": {
    "empty": 0,
-   "ok": 14437,
+   "ok": 14442,
    "skip_until": ""
   },
   "ICN-TSA": {
@@ -771,7 +771,7 @@
    "skip_until": "2026-12-12"
   }
  },
- "updated_at": "2026-12-11 17:14",
+ "updated_at": "2026-12-12 11:22",
  "empty_seen": {
   "ICN|NGS|2027-01-29|3": "2026-12-11 16:31",
   "ICN|AOJ|2027-02-10|4": "2026-11-27 06:51",
@@ -3303,6 +3303,7 @@
   "ICN|CXR|2027-02-04|4": "2026-12-11 16:31",
   "GMP|TSA|2026-12-19|2": "2026-12-11 16:31",
   "ICN|MYJ|2026-12-27|5": "2026-12-11 16:31",
-  "ICN|MYJ|2026-12-31|3": "2026-12-11 16:31"
+  "ICN|MYJ|2026-12-31|3": "2026-12-11 16:31",
+  "ICN|AOJ|2027-03-12|3": "2026-12-12 11:19"
  }
 }
