@@ -1,3 +1,4 @@
 ﻿collected_at,region,origin,destination,depart_date,return_date,nights,price_krw,airlines,stops,depart_time,arrive_time,duration_min
 2027-01-01 06:16,일본,ICN,CTS,2027-02-13,2027-02-15,2,512000,Trinity Airways,0,10:20,13:10,170
 2027-01-01 19:51,일본,ICN,CTS,2027-02-26,2027-03-03,5,562000,진에어,0,09:40,12:20,160
+2027-01-02 06:38,대만,ICN,RMQ,2027-01-08,2027-01-10,2,437200,진에어,0,07:50,10:00,190
